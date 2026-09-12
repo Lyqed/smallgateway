@@ -1,6 +1,6 @@
 # smallgateway
 
-A deliberately small gateway for LLM traffic. Experimental, by Anton Braverman.
+A deliberately small gateway for LLM traffic, by Anton Braverman.
 
 [Website](https://smallgateway.vercel.app) · [Getting started](docs/10-getting-started.md) · [Contributing](CONTRIBUTING.md)
 
